@@ -83,6 +83,8 @@
 6. После успешного сообщения подождите ещё **40–60 секунд**, пока ГУ полностью перезагрузится.
 
 ---
+**Кодировки для NBT_EVO Anroid_Auto** - всё активировать: 
+REMOTE_HMI, A4A, A4A_REMOTE_APPS (A4A_REMOTE_APS), A4A_ANDROID, A4A_WIRELESS_ANDROID, ENT_MIRACAST, ENT_MC_WLAN_STREAM_DMP, ENT_MIRACAST_DISPLAY_SETTINGS, WLAN_WIFI_DIRECT, WLAN_STATUS, WLAN_AP
 
 ## Подключение после успеха
 
